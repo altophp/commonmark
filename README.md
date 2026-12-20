@@ -6,7 +6,27 @@
 
 Reusable `league/commonmark` extensions in a monorepo, installable as either the umbrella package `alto/commonmark` or as standalone per-extension packages.
 
-## Quick start
+<p align="center">
+  <a href="https://github.com/altophp/commonmark"><img alt="PHP Version" src="https://img.shields.io/badge/PHP-8.3+-1e40af?logoColor=white&amp;labelColor=000"></a>
+  <a href="https://github.com/altophp/commonmark/actions"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/altophp/commonmark/CI.yml?branch=main&amp;label=Tests&amp;logoColor=white&amp;logoSize=auto&amp;labelColor=000&amp;color=2563eb"></a>
+  <a href="https://packagist.org/packages/alto/commonmark"><img alt="Packagist Version" src="https://img.shields.io/packagist/v/alto/commonmark?label=Stable&amp;logoColor=white&amp;logoSize=auto&amp;labelColor=000&amp;color=4ba3f7"></a>
+  <a href="https://github.com/sponsors/smnandre"><img alt="GitHub Sponsors" src="https://img.shields.io/github/sponsors/smnandre?logo=github-sponsors&amp;logoColor=4ba3f7&amp;logoSize=auto&amp;label=%20Sponsor&amp;labelColor=000&amp;color=2979ff"></a>
+  <a href="./LICENSE"><img alt="License" src="https://img.shields.io/github/license/altophp/commonmark?label=License&amp;logoColor=white&amp;logoSize=auto&amp;labelColor=000&amp;color=1e40af"></a>
+</p>
+
+## Installation
+
+Install ALTO CommonMark with Composer:
+
+```bash
+composer require alto/commonmark
+```
+
+`alto/commonmark` declares `replace` on all standalone packages, so dependency resolution stays compatible whether you install one or all.
+
+ALTO CommonMark requires PHP 8.3 or later and `league/commonmark`.
+
+## Quick Start
 
 ```php
 use Alto\CommonMark\Extension\HeadingLevel\HeadingLevelExtension;
@@ -22,14 +42,6 @@ echo (new MarkdownConverter($environment))->convert('# Hello');
 ```
 
 This renders `<h2>Hello</h2>` so the document can sit beneath a page title.
-
-## Installation
-
-```bash
-composer require alto/commonmark
-```
-
-`alto/commonmark` declares `replace` on all standalone packages, so dependency resolution stays compatible whether you install one or all.
 
 ## Documentation
 
@@ -70,7 +82,7 @@ echo "Hello";
 </figure>
 ```
 
-[Documentation](https://altophp.com/commonmark/docs/extensions/code-block-title) · [GitHub](https://github.com/alto/commonmark/tree/main/src/Extension/CodeBlockTitle) · [Packagist](https://packagist.org/packages/alto/commonmark-code-block-title)
+[Documentation](https://altophp.com/commonmark/docs/extensions/code-block-title) · [GitHub](https://github.com/altophp/commonmark/tree/main/src/Extension/CodeBlockTitle) · [Packagist](https://packagist.org/packages/alto/commonmark-code-block-title)
 
 ---
 
@@ -89,7 +101,7 @@ Final content.
 <section><h2>Subtopic 2</h2><p>Final content.</p></section>
 ```
 
-[Documentation](https://altophp.com/commonmark/docs/extensions/content-slicer) · [GitHub](https://github.com/alto/commonmark/tree/main/src/Extension/ContentSlicer) · [Packagist](https://packagist.org/packages/alto/commonmark-content-slicer)
+[Documentation](https://altophp.com/commonmark/docs/extensions/content-slicer) · [GitHub](https://github.com/altophp/commonmark/tree/main/src/Extension/ContentSlicer) · [Packagist](https://packagist.org/packages/alto/commonmark-content-slicer)
 
 ---
 
@@ -107,7 +119,7 @@ The one you don't need until you really do — then it's irreplaceable. Shifts, 
 <h3>Section</h3>
 ```
 
-[Documentation](https://altophp.com/commonmark/docs/extensions/heading-level) · [GitHub](https://github.com/alto/commonmark/tree/main/src/Extension/HeadingLevel) · [Packagist](https://packagist.org/packages/alto/commonmark-heading-level)
+[Documentation](https://altophp.com/commonmark/docs/extensions/heading-level) · [GitHub](https://github.com/altophp/commonmark/tree/main/src/Extension/HeadingLevel) · [Packagist](https://packagist.org/packages/alto/commonmark-heading-level)
 
 ---
 
@@ -123,7 +135,7 @@ Solves copy-paste drift between your docs and your source code. Pulls external f
 </code></pre>
 ```
 
-[Documentation](https://altophp.com/commonmark/docs/extensions/import) · [GitHub](https://github.com/alto/commonmark/tree/main/src/Extension/Import) · [Packagist](https://packagist.org/packages/alto/commonmark-import)
+[Documentation](https://altophp.com/commonmark/docs/extensions/import) · [GitHub](https://github.com/altophp/commonmark/tree/main/src/Extension/Import) · [Packagist](https://packagist.org/packages/alto/commonmark-import)
 
 ---
 
@@ -139,7 +151,7 @@ The backbone of large documentation sets. Pulls in and fully parses markdown fra
 <p>This is the introduction section.</p>
 ```
 
-[Documentation](https://altophp.com/commonmark/docs/extensions/include) · [GitHub](https://github.com/alto/commonmark/tree/main/src/Extension/Include) · [Packagist](https://packagist.org/packages/alto/commonmark-include)
+[Documentation](https://altophp.com/commonmark/docs/extensions/include) · [GitHub](https://github.com/altophp/commonmark/tree/main/src/Extension/Include) · [Packagist](https://packagist.org/packages/alto/commonmark-include)
 
 ---
 
@@ -157,7 +169,7 @@ Indispensable plumbing for any hosted documentation setup. Decouples your markdo
 <img src="https://docs.example.com/assets/logo.svg" alt="Logo">
 ```
 
-[Documentation](https://altophp.com/commonmark/docs/extensions/link-rewriter) · [GitHub](https://github.com/alto/commonmark/tree/main/src/Extension/LinkRewriter) · [Packagist](https://packagist.org/packages/alto/commonmark-link-rewriter)
+[Documentation](https://altophp.com/commonmark/docs/extensions/link-rewriter) · [GitHub](https://github.com/altophp/commonmark/tree/main/src/Extension/LinkRewriter) · [Packagist](https://packagist.org/packages/alto/commonmark-link-rewriter)
 
 ---
 
@@ -177,7 +189,7 @@ The flagship of the set. Embeds a real file — not a copy — directly into you
 </div>
 ```
 
-[Documentation](https://altophp.com/commonmark/docs/extensions/source) · [GitHub](https://github.com/alto/commonmark/tree/main/src/Extension/Source) · [Packagist](https://packagist.org/packages/alto/commonmark-source)
+[Documentation](https://altophp.com/commonmark/docs/extensions/source) · [GitHub](https://github.com/altophp/commonmark/tree/main/src/Extension/Source) · [Packagist](https://packagist.org/packages/alto/commonmark-source)
 
 ---
 
@@ -199,7 +211,7 @@ A must-have for any document longer than a page. Drop `@toc` where you want the 
 </div>
 ```
 
-[Documentation](https://altophp.com/commonmark/docs/extensions/table-of-contents) · [GitHub](https://github.com/alto/commonmark/tree/main/src/Extension/TableOfContents) · [Packagist](https://packagist.org/packages/alto/commonmark-table-of-contents)
+[Documentation](https://altophp.com/commonmark/docs/extensions/table-of-contents) · [GitHub](https://github.com/altophp/commonmark/tree/main/src/Extension/TableOfContents) · [Packagist](https://packagist.org/packages/alto/commonmark-table-of-contents)
 
 ---
 
@@ -232,7 +244,7 @@ console.log('Hello');
 </div>
 ```
 
-[Documentation](https://altophp.com/commonmark/docs/extensions/tabs) · [GitHub](https://github.com/alto/commonmark/tree/main/src/Extension/Tabs) · [Packagist](https://packagist.org/packages/alto/commonmark-tabs)
+[Documentation](https://altophp.com/commonmark/docs/extensions/tabs) · [GitHub](https://github.com/altophp/commonmark/tree/main/src/Extension/Tabs) · [Packagist](https://packagist.org/packages/alto/commonmark-tabs)
 
 ## Contributing
 
