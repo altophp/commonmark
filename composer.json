@@ -40,7 +40,7 @@
         }
     ],
     "require": {
-        "php": "^8.3",
+        "php": ">=8.3",
         "league/commonmark": "^2.7"
     },
     "require-dev": {
